@@ -4,7 +4,7 @@ title: "Privacy Policy"
 
 _Last updated: December 19, 2026_
 
-This page explains what information Akatsuki collects, what we use it for, and who else gets it. It covers our website, our game server, our Discord servers and the software we offer, such as the Akatsuki patcher.
+This page explains what information Akatsuki collects, what we use it for, and who else gets it. It covers our website, our game server, our Discord servers and the software we offer.
 
 If you have a question or a request, write to support@akatsuki.gg or open a ticket on our [Discord server](https://akatsuki.gg/discord).
 
@@ -16,7 +16,7 @@ If you have a question or a request, write to support@akatsuki.gg or open a tick
 
 **Technical information.** Your IP address and a rough location based on it, details about your device and browser, and logs of how you use our services. We use cookies to keep you logged in, to remember your settings, and to recognise your browser.
 
-**Information that helps us keep the game fair.** The software you play with sends us technical information that we use to find cheating and multiple accounts. Depending on the game client and add-ons you use, such as the Akatsuki patcher, it can include identifiers of your device, details about the game client and changes made to it, and the programs running on your computer, including their window titles.
+**Information that helps us keep the game fair.** The software you play with, including software we offer, sends us technical information that we use to find cheating and multiple accounts. This can include identifiers of your device, details about the game client and changes made to it, and the programs running on your computer, including their window titles.
 
 **Payments.** If you buy something, the payment company tells us who paid and what for, such as your name, email address and postal address. We don't get your card or bank details.
 
