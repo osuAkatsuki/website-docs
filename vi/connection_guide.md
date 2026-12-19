@@ -9,6 +9,8 @@ old_id: 1
 - Chạy Akatsuki Patcher.
 - Chúc bạn chơi game vui vẻ!
 
+Patcher gửi cho bọn mình thông tin kỹ thuật, như được mô tả trong [chính sách quyền riêng tư](https://akatsuki.gg/doc/privacy) (bằng tiếng Anh).
+
 ## Kết nối tới Akatsuki: Windows Shortcut
 
 - Tìm file `osu!.exe` trên máy tính của bạn.

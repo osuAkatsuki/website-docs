@@ -67,7 +67,9 @@ You can change much of your information in your settings. You can also ask us fo
 
 When we delete an account, we remove what identifies you from it, such as your username, email address, IP addresses and avatar. Scores and statistics stay, without your name. Some things aren't removed automatically, such as replays, chat messages and linked accounts, so tell us if you want those deleted too. We may have to keep some records, such as those of payments.
 
-If you live in the EU, the UK or another place with similar laws, you can also object to how we use your information or ask us to limit it. You can complain to your local data protection authority.
+We handle everyone's information in the same way, so we usually can't make exceptions for one account. If you don't agree with this policy, please don't use our services, and ask us to delete your account if you have one.
+
+Some places, such as the EU and the UK, give you more rights by law, including the right to complain to your data protection authority. This policy doesn't limit those.
 
 # Age
 
