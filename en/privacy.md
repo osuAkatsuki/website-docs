@@ -65,7 +65,9 @@ We keep most information until you ask us to delete it, also when you stop playi
 
 You can change much of your information in your settings. You can also ask us for a copy of it, or to correct or delete it. We may ask you to show that the account is yours.
 
-When we delete an account, we remove what identifies you from it, such as your username, email address, IP addresses and avatar. Scores and statistics stay, without your name. Some things aren't removed automatically, such as replays, chat messages and linked accounts, so tell us if you want those deleted too. We may have to keep some records, such as those of payments.
+When we delete an account, we remove what identifies you from it, such as your username, email address, IP addresses, avatar and linked accounts. We also delete the chat messages you sent. Scores and statistics stay, without your name. Some things aren't removed automatically, such as replays, comments and technical logs of your scores, so tell us if you want those deleted too.
+
+We may have to keep some records, such as those of payments. If your account was restricted or banned, we also keep what we need to uphold that, such as identifiers of your device, for as long as the restriction or ban lasts.
 
 We handle everyone's information in the same way, so we usually can't make exceptions for one account. If you don't agree with this policy, please don't use our services, and ask us to delete your account if you have one.
 
