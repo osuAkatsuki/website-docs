@@ -43,7 +43,7 @@ We share information with companies that help us run Akatsuki, and only what the
 
 - hosting, storage and network protection, such as Hetzner, Wasabi and Cloudflare
 - payments, such as PayPal
-- email, spam protection, checking uploaded pictures and looking up where an IP address is from, such as Google and Amazon
+- email, spam protection and looking up where an IP address is from, such as Mailgun and Google
 - AI tools, such as those of Anthropic and OpenAI
 - services you connect to your account, such as Discord and Twitch
 
@@ -63,9 +63,9 @@ We keep most information until you ask us to delete it, also when you stop playi
 
 # Your choices
 
-You can change much of your information in your settings. You can also ask us for a copy of it, or to correct or delete it. We may ask you to show that the account is yours.
+You can change much of your information in your settings, and [download a copy of it](https://akatsuki.gg/settings/data). The download also says what's not in it. You can also ask us for the rest, or to correct or delete your information. We may ask you to show that the account is yours.
 
-When we delete an account, we remove what identifies you from it, such as your username, email address, IP addresses, avatar and linked accounts. We also delete the chat messages you sent. Scores and statistics stay, without your name. Some things aren't removed automatically, such as replays, comments and technical logs of your scores, so tell us if you want those deleted too.
+When we delete an account, we remove what identifies you from it, such as your username, email address, IP addresses, avatar and linked accounts. We also delete the chat messages you sent. Scores and statistics stay, without your name. Some things aren't removed automatically, such as replays, comments, screenshots and technical logs of your scores, so tell us if you want those deleted too.
 
 We may have to keep some records, such as those of payments. If your account was restricted or banned, we also keep what we need to uphold that, such as identifiers of your device, for as long as the restriction or ban lasts.
 
