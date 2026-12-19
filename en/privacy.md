@@ -25,7 +25,7 @@ If you have a question or a request, write to support@akatsuki.gg or open a tick
 # What we use it for
 
 - To run the game, the website, leaderboards and profiles.
-- To find cheating, multiple accounts and other rule breaking. We don't explain how, because that would help people get around it.
+- To find cheating, multiple accounts and other rule breaking. We don't explain how, because that would help people get around it. Some restrictions are automatic, and you can [appeal them](https://akatsuki.gg/doc/restrictions_appeals).
 - To answer you, and to send emails you need, such as a password reset.
 - To keep our services safe, fix problems and make Akatsuki better.
 
@@ -53,13 +53,13 @@ We may also have to share information if the law requires it.
 
 # AI tools
 
-We use AI tools to find problems, suggest fixes and answer questions. They can process messages on our Discord servers, including tickets, as well as our logs and our database. They can't read passwords or login tokens. People on our team decide what is done about an account.
+We use AI tools to find problems, suggest fixes and answer questions. They can process messages on our Discord servers, including tickets, as well as our logs and our database. They can't read passwords or login tokens, and they don't decide anything about your account.
 
 We don't allow the companies behind these tools to train their models with your information.
 
 # How long we keep it
 
-We keep most information until you ask us to delete it, also when you stop playing. We delete logs after a year at most. Deleted information can stay in backups for longer.
+We keep most information until you ask us to delete it, also when you stop playing. We delete our servers' logs after a year at most. Deleted information can stay in backups for longer.
 
 # Your choices
 
