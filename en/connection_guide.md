@@ -9,6 +9,8 @@ old_id: 1
 - Run the Akatsuki Patcher.
 - Enjoy playing osu! on Akatsuki!
 
+The patcher sends us technical information, as described in our [privacy policy](https://akatsuki.gg/doc/privacy).
+
 ## How to Connect to Akatsuki: Windows Shortcut
 
 - Locate the `osu!.exe` application on your computer.
