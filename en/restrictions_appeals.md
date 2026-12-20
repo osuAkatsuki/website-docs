@@ -8,6 +8,7 @@ old_id: 20
 Your account may be placed into a "restricted" state when you are guilty of breaking rules that are severe enough to require a community timeout. Some restrictions are caused by automated processes and in these cases your restriction will be lifted without issue.
 
 When your account is restricted, the following features are disabled or limited:
+
 - multiplayer participation
 - in-game chat
 - private messaging
@@ -27,6 +28,7 @@ If you are unsure why your restriction happened, this is fine and often means th
 # Why did I get restricted?
 
 The most common reasons for restrictions are as follows:
+
 - **Multi-accounting**. Multi-accounting is prohibited on Akatsuki, and this rule is strictly enforced. If you have been found guilty of multi-accounting, your first account will be replaced in a restricted state while any multi-accounts will be permanently disabled. This is non-negiotable. If you multi-accounted because you had trouble accessing your first account (or forgot what it was called), please read above regarding regaining access to this account before appealing.
 - **Account sharing**. Account sharing is the act of playing on another person's account, or having another person play on yours. In some cases, you may be automatically restricted for this reason in cases of shared PCs. If this is the case, please see above regarding erroneous restrictions - we can get this sorted! In event of account sharing, both accounts will be punished under the same circumstances.
 - **Cheating**. Using any kind of third-party programs or unfair advantages to enhance your gameplay will result in an immediate restriction. If you are unsure whether something is not allowed - **ask**. We do **not** take responsibility for you using unauthorised programs.
