@@ -1,29 +1,26 @@
 # website-docs
 
-A repository containing the documentation available at the Akatsuki website on https://akatsuki.gg/doc. This is made mainly for translation purposes.
+The documents that players see at https://akatsuki.gg/doc, in all languages of the website. The English ones in `en/` are the originals, and the other folders have their translations.
 
-## How to create new files
+## Changing a document
 
-As a translator, you're not expected to understand anything about programming. We just expect you to know a bit about Markdown and HTML: enough to understand what is formatting and what is text you need to translate. Generally speaking, everything inbetween `<>` is HTML, and text sorrounded by `_*` is Markdown. Also, you should know that to make a new paragraph/line, you need to make two newlines (one won't be enough).
+1. Change the document in `en/`, or add a new one there. The file's name becomes its address.
+2. Run this. It has Claude translate the documents that are new, or whose English version has changed, and needs [Claude Code](https://claude.com/claude-code), logged in:
 
-First of all, discuss in your language's chat what file you want to translate. You don't want to have two people working on the same file! Once you have been assigned a file to translate, go to the `en` folder, click the file you need to translate, and then raw.
+   ```bash
+   python3 translate.py
+   ```
 
-![](https://u.nya.is/hbtndy.png)
+3. Commit the English version and the translations together.
 
-You should be brought to a page with Markdown/HTML code. Select it all and copy it, or simply `Ctrl + A` followed by `Ctrl + C`. Now, from the root of the project, click on "Create new file".
+If a translation belongs to an older version of the English document, the website shows a notice about it. `python3 translate.py --check` lists those, and runs on every pull request.
 
-![](https://u.nya.is/mpxdif.png)
+## Correcting a translation
 
-First of all you should name your file properly. First, set the name: it should be `<2 letter country code>/<original name>.md`. For instance, if I am translating `irc.md` into French, I would set the title to `fr/irc.md`. If unsure on your 2 letter country code, just ask Mempler on the Discord.
+Change it in its language's folder. Corrections stay when the English version changes, because Claude gets the old translation to work from. Leave `reference_version` as it is: it says which version of the English document the translation belongs to.
 
-Then, in "Edit new file", paste the text you copied. And before getting into the translation, go to [md5sums.txt](md5sums.txt), and check what's the English md5sum for your file. Then, at the top of the file, delete `old_id`, and write: `reference_version: <md5hash>`, and translate the title. For instance:
+## Adding a language
 
-```
----
-title: "Faq"
-reference_version: 2691370caa5d6c6b071a18281bd440de
----
-Wie funzn dat hier ?!?
-```
+Create a folder with the code that the website uses for it, such as `cs`, and run the script.
 
-Then, smash your keyboard until you get something that you understand in the language you're supposed to be translating into. Once you're satisfied with the result, check out the preview (if it looks really odd, make sure you haven't fucked up formatting somewhere, or ask Mempler for help). Once you're done, commit the new file: set the commit title to, for instance, `Translate faq.md into German`, and you can leave the description empty. To end it all, create the pull request.
+The website gets the documents when it is built, so changes show up with its next deploy.

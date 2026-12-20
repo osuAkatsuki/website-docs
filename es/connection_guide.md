@@ -1,57 +1,57 @@
 ---
 title: "Cómo conectarse"
-reference_version: 7dc4cffa956ec184a9bb8c7c2e27e39a
+reference_version: 97d1b88975a17b794a7e547469227598
 ---
 
-## Como conectarse a Akatsuki: Parche
+## Cómo conectarse a Akatsuki: Patcher
 
-- Descargar el Patcher de Akatsuki, puedes encontrarlo [aquí](https://akatsuki.gg/patcher).
-- Ejecuta el parche de Akatsuki.
-- ¡Disfruta jugando osu! en Akatsuki!
+- Descarga el Akatsuki Patcher; puedes encontrarlo [aquí](https://akatsuki.gg/patcher).
+- Ejecuta el Akatsuki Patcher.
+- ¡Disfruta jugando a osu! en Akatsuki!
 
-El parche nos envía información técnica, como se describe en nuestra [política de privacidad](https://akatsuki.gg/doc/privacy) (en inglés).
+El patcher nos envía información técnica, tal como se describe en nuestra [política de privacidad](https://akatsuki.gg/doc/privacy).
 
-## Como conectarse a Akatsuki: Acceso directo de Windows
+## Cómo conectarse a Akatsuki: acceso directo de Windows
 
-- Encuentra la aplicación `osu!.exe` en tu computadora.
-- Haz click derecho en el archivo `osu!.exe` y selecciona **Crear acceso directo**.
-- Haz click derecho en el acceso directo recién creado y selecciona **Propiedades**.
-- En **Propiedades**, agrega `-devserver akatsuki.gg` en el campo **Destino**.
-- Haz click en el botón **Aplicar** para guardar los cambios.
+- Busca la aplicación `osu!.exe` en tu ordenador.
+- Haz clic derecho en el archivo `osu!.exe` y selecciona **Crear acceso directo**.
+- Haz clic derecho en el acceso directo que acabas de crear y selecciona **Propiedades**.
+- En **Propiedades**, añade `-devserver akatsuki.gg` al campo **Destino**.
+- Haz clic en el botón **Aplicar** para guardar los cambios.
 - Cierra la ventana de **Propiedades**.
-- Ejecuta el juego desde el acceso directo.
-- ¡Disfruta jugando osu! en Akatsuki!
+- Inicia el juego desde el acceso directo.
+- ¡Disfruta jugando a osu! en Akatsuki!
 
-También puedes encontrar un video tutorial [aquí](https://youtu.be/vN8zqgmN_kI)!
+¡También puedes ver un tutorial en vídeo [aquí](https://youtu.be/vN8zqgmN_kI)!
 
-## Como conectarse a Akatsuki: Linux 
+## Cómo conectarse a Akatsuki: Linux 
 
-- Abre el script que usas para iniciar osu!
-- Si `"$@"` aun no está presente después de `osu!.exe`, agrégalo. Por ejemplo, modifica `wine osu\!.exe` a `wine osu\!.exe "$@"`.
-- Cuando inicies el script, agrega `-devserver akatsuki.gg`. Por ejemplo, si normalmente usas `./osu.sh` para iniciar osu!, ejecuta `./osu.sh -devserver akatsuki.gg`.
+- Abre tu script de inicio de osu!.
+- Si `"$@"` no aparece ya después de `osu!.exe`, añádelo. Por ejemplo, cambia `wine osu\!.exe` por `wine osu\!.exe "$@"`.
+- Al ejecutar el script, añade `-devserver akatsuki.gg`. Por ejemplo, si sueles usar `./osu.sh` para iniciar osu!, ejecuta `./osu.sh -devserver akatsuki.gg`.
 
-Si juegas exclusivamente en Akatsuki, puedes reemplazar `"$@"` con `-devserver akatsuki.gg`. De esta manera, no tendrás que escribir la dirección del servidor cada vez que quieras jugar.
+Si solo juegas en Akatsuki, puedes reemplazar `"$@"` por `-devserver akatsuki.gg`. ¡Así no tendrás que escribir la dirección del servidor cada vez que quieras jugar!
 
-## Como conectase a Akatsuki: MacOS
+## Cómo conectarse a Akatsuki: macOS
 
 ### Si ejecutas `osu!.exe` directamente: 
-- Buscar **EXE Flags** en las propiedades del archivo.
-- Agrega `-devserver akatsuki.gg` en el cuadro de argumentos.
-- Guarda los cambios y luego ejecútalo normalmente.
-- ¡Disfruta jugando osu! en Akatsuki!
+- Busca **EXE Flags** en las propiedades del archivo.
+- Añade `-devserver akatsuki.gg` al cuadro de argumentos.
+- Guarda los cambios y ejecútalo con normalidad.
+- ¡Disfruta jugando a osu! en Akatsuki!
 
-### Si ejecutas `osu!.exe` a través de un archivo bat (`execute.bat`):
+### Si ejecutas `osu!.exe` mediante un archivo bat (`execute.bat`):
 - Abre el **archivo bat** en un editor de archivos.
-- Agrega `-devserver akatsuki.gg` en la misma línea que inicia `C:\osu!\osu!.exe`.
-- Guarda los cambios y luego ejecútalo normalmente.
-- ¡Disfruta jugando osu! en Akatsuki!
+- Añade `-devserver akatsuki.gg` en la misma línea que start `C:\osu!\osu!.exe`.
+- Guarda los cambios y ejecútalo con normalidad.
+- ¡Disfruta jugando a osu! en Akatsuki!
 
-## Como volver a Bancho:
+## Cómo volver a Bancho:
 
 - Elimina el comando `-devserver akatsuki.gg` del acceso directo que usas para iniciar osu!.
 
-Es recomendado mantener al menos dos accesos directos: uno para el [servidor oficial](https://osu.ppy.sh) y otro para Akatsuki. Por razones de seguridad, cada vez que cambies de servidor, deberás volver a ingresar tus credenciales de inicio de sesión.
+Se recomienda tener al menos dos accesos directos: uno para el [servidor oficial](https://osu.ppy.sh) y otro para Akatsuki. Por motivos de seguridad, cada vez que cambies de servidor tendrás que volver a introducir tus datos de inicio de sesión.
 
 ## Solución de problemas:
 
-- Si tienes algún problema, no dudes en contactarnos a través de nuestro [Discord](https://akatsuki.gg/discord).
+- Si tienes algún problema, ¡no dudes en contactarnos a través de nuestro [Discord](https://akatsuki.gg/discord)!
