@@ -7,7 +7,7 @@ old_id: 69
 Maps that are currently submitted on [official server](https://osu.ppy.sh) but don't have any nomination statuses can receive custom ones on Akatsuki. If a player is interested in having a map go through an evaluation process, they must send it to their respective mode in the Nomination Request category on [Discord](https://akatsuki.gg/discord):
 
 - `#nomination-std`: Available for osu! [standard](https://osu.ppy.sh/wiki/en/Game_mode/osu!) maps;
-- `#nomination-taiko`: Available for osu! [taiko](https://osu.ppy.shwiki/en/Game_mode/osu!taiko) maps;
+- `#nomination-taiko`: Available for osu! [taiko](https://osu.ppy.sh/wiki/en/Game_mode/osu!taiko) maps;
 - `#nomination-ctb`: Available for osu! [catch the beat](https://osu.ppy.sh/wiki/en/Game_mode/osu!catch) maps;
 - `#nomination-mania`: Available for osu! [mania](https://osu.ppy.sh/wiki/en/Game_mode/osu!mania) maps;
 
