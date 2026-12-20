@@ -7,7 +7,7 @@ old_id: 69
 Các map được gửi lên [server chính thức](https://osu.ppy.sh) nhưng không được đề cử (pending/graveyard) có thể được đề cử trên Akatsuki. Nếu bạn muốn "rank" một map, bạn phải gửi map vào đúng channel trong khu vực Nomination Request trên [Discord](https://akatsuki.gg/discord):
 
 - `#nomination-std`: Dành cho map osu! [standard](https://osu.ppy.sh/wiki/en/Game_mode/osu!);
-- `#nomination-taiko`: Dành cho map osu! [taiko](https://osu.ppy.shwiki/en/Game_mode/osu!taiko);
+- `#nomination-taiko`: Dành cho map osu! [taiko](https://osu.ppy.sh/wiki/en/Game_mode/osu!taiko);
 - `#nomination-ctb`: Dành cho map osu! [catch the beat](https://osu.ppy.sh/wiki/en/Game_mode/osu!catch);
 - `#nomination-mania`: Dành cho map osu! [mania](https://osu.ppy.sh/wiki/en/Game_mode/osu!mania);
 

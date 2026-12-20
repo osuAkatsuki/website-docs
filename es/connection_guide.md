@@ -9,6 +9,8 @@ reference_version: 7dc4cffa956ec184a9bb8c7c2e27e39a
 - Ejecuta el parche de Akatsuki.
 - ¡Disfruta jugando osu! en Akatsuki!
 
+El parche nos envía información técnica, como se describe en nuestra [política de privacidad](https://akatsuki.gg/doc/privacy) (en inglés).
+
 ## Como conectarse a Akatsuki: Acceso directo de Windows
 
 - Encuentra la aplicación `osu!.exe` en tu computadora.

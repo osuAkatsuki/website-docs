@@ -8,6 +8,7 @@ old_id: 20
 Tài khoản của bạn có thể bị đẩy vào chế độ "hạn chế" khi bạn có những hành vi bất thường, đáng ngờ, hoặc phạm quy đủ nghiêm trọng để nhận được một án phạt "tách biệt cộng đồng". Một số lệnh hạn chế có thể được tự động áp dụng dể phòng vệ, và đa số sẽ được huỷ bỏ nếu không có vấn đề gì.
 
 Khi tài khoản của bạn bị hạn chế, những chức năng sau có thể bị tắt hoàn toàn hoặc bị giới hạn:
+
 - tham gia multiplayer
 - chat trong game
 - nhắn tin riêng
@@ -27,6 +28,7 @@ Nếu bạn không chắc tại sao hạn chế của mình lại xảy ra thì 
 # Vì sao mình lại bị hạn chế?
 
 Một trong những lý do thường gặp nhất cho các tài khoản bị hạn chế là:
+
 - **Chơi nhiều tài khoản**. Việc chơi nhiều tài khoản hoàn toàn bị cấm trên Akatsuki, và quy tắc này được thực thi nghiêm ngặt. Nếu bạn bị kết tội sử dụng nhiều tài khoản, tài khoản đầu tiên của bạn sẽ bị đổi sang trạng thái hạn chế trong khi mọi tài khoản khác bạn đã tạo sẽ bị vô hiệu hóa vĩnh viễn và điều này không thể được thương lượng. Nếu bạn sử dụng nhiều tài khoản vì gặp sự cố khi truy cập vào tài khoản đầu tiên của mình (hoặc quên tên tài khoản), vui lòng đọc phần trên về cách lấy lại quyền truy cập vào tài khoản này trước khi kháng nghị.
 - **Chia sẻ tài khoản**. Chia sẻ tài khoản là hành động chơi trên tài khoản của người khác hoặc nhờ người khác chơi trên tài khoản của bạn. Trong một số trường hợp, bạn có thể tự động bị hạn chế vì lý do này trong trường hợp dùng chung một máy tính. Nếu đây là bạn, vui lòng xem phần ở trên về các hạn chế sai sót - chúng mình có thể giúp bạn giải quyết vấn đề này! Trong trường hợp chia sẻ tài khoản, cả hai tài khoản sẽ bị xử phạt như nhau.
 - **Gian lận**. Việc sử dụng bất kỳ phần mềm của các bên thứ ba để có lợi thế không công bằng sẽ khiến tài khoản của bạn bị hạn chế ngay lập tức. Nếu bạn không chắc chắn liệu một phần mềm có được phép hay không - **hãy hỏi**. Chúng mình **không** chịu trách nhiệm về việc bạn sử dụng các chương trình trái phép.
