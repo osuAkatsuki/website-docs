@@ -1,17 +1,16 @@
 ---
-title: "Aika Befehle"
-reference_version: 3003188120241d686c132ad8e88a11e2
+title: "Aika-Befehle"
+reference_version: d1336ea03d0d21a2a691c3e191a7bd7d
 ---
-Dies sind die Befehle für unseren Bot, Aika.
+
+Das sind die Befehle, die unser Chatbot Aika unterstützt.  
 
 ### Allgemeine Befehle
-- `!roll` - Wählt eine zufällige Zahl von 0 bis 100 aus.
-- `!roll <num>` - Wählt eine zufällige Zahl von 0 bis num aus.
-- `!help` - Hilft dir.
-- `!pp [mode]` - Zeigt dein PP. Ist der `mode` nicht vorhanden, so zeigt Aika dein PP vom aktuellen Spielmodus. Ist der Modus vorhanden (Also `std/taiko/ctb/mania`), so zeigt Aika dein PP für diesen Spielmodus. **Dieser Befehl funktioniert nur in PNs**
-- `!update` - Aktualisiert das Beatmapset, welches du in unserem Beatmap-Mirror `/np`ed hast. Nutze dies, wenn du eine Beatmap von osu!direct downloadest, jedoch die Beatmap veraltet oder zu neu ist.
+- `!roll` - Gibt eine Zufallszahl von 0 bis 100 aus  
+- `!roll <num>` - Gibt eine Zufallszahl von 0 bis num aus  
+- `!help` - Zeigt die Hilfe an  
 
-### FAQ Befehle
+### FAQ-Befehle
 - `!faq rules`  
 - `!faq swearing`  
 - `!faq spam`  
@@ -23,25 +22,25 @@ Dies sind die Befehle für unseren Bot, Aika.
 - `!faq changelog`  
 - `!faq status`  
 
-### Tillerino-ähnliche Befehle
-Aika hat ein paar Befehle, welche ähnlich für Tillerino sind. Diese Befehle funktionieren nur, wenn du Aika privat anschreibst. Vergiss nicht, dass das PP-System nur für osu!standard und osu!mania umgesetzt wurde. Momentan kann der Bot keine Beatmapvorschläge anbieten.
+### Befehle wie bei Tillerino
+Aika hat einige Befehle, die denen von Tillerino ähneln. Sie funktionieren nur, wenn du sie Aika per PN schickst. Denk daran, dass es das PP-System nur für osu!standard und osu!mania gibt. Beatmaps empfehlen kann der Bot im Moment nicht, diese Funktion kommt hoffentlich später.
 
-- `/np` - Zeigt PP für den momentanen Song an. (Nur für osu!standard)  
-- `!last` - Zeigt Infos (und erhaltenes PP, falls es ein osu!standard-Score ist.)
-- `!with <mods>` - Zeigt PP für die vorherige, angefragte Beatmap mit Mods an. Unterstütze Mods sind `NF, EZ, HD, HR, DT, HT, NC, FL, SO.`. Benutze keine Leerzeichen für mehrere Mods. (z.B.: `!with HDHR`)
+- `/np` - Zeigt die PP für den Song an, der gerade läuft (nur bei osu!standard-Songs)  
+- `!last` - Zeigt Infos zum zuletzt eingereichten Score an (und die erhaltenen PP, wenn es ein osu!standard-Score war)  
+- `!with <mods>` - Zeigt die PP für die zuletzt angefragte Beatmap mit den gewünschten Mods an. Unterstützte Mods sind `NF, EZ, HD, HR, DT, HT, NC, FL, SO, RX, AP.`. Schreib mehrere Mods ohne Leerzeichen (z. B. `!with HDHR`)
 
-### Admin Befehle
-- `!system restart` - Neustart des Servers. Jede Verbindung wird getrennt und wieder automatisch verbunden.
-- `!system status` - Zeigt den Serverstatus.
-- `!system reload` - Neu laden der Banchoeinstellungen (, welche von RAP editierbar sind).
-- `!system maintenance on/off` - An-/Ausschalten von Bancho's Wartungsmodus.
-- `!moderated on/off` - An-/Ausschalten des gemäßigten Modus für den aktuellen Kanal.
-- `!silence <username> <count> <unit (s/m/h/d)> <reason>` - Schalte einen Spieler stumm.
-- `!unsilence <target>` - Entferne den Mute einer Person.
-- `!kick <username>` - Kicke ein Spieler vom Server.
-- `!ban <username>` - Bann und kick jemanden.
-- `!unban <username>` - Entbann jemanden.  
-- `!restrict <username>` - Restricte jemanden. 
-- `!unrestrict <username>` - Unrestrict jemanden. 
-- `!alert <message>` - Sende eine Benachrichtugung zu jedem Spieler, welcher Verbunden ist.
-- `!alertu  <username> <message>` - Sende eine Benachrichtigung zu einem bestimmten Spieler.
+### Admin-Befehle
+- `!system restart` - Startet den Server neu. Bei allen wird die Verbindung getrennt und automatisch wiederhergestellt  
+- `!system status` - Zeigt den Serverstatus an  
+- `!system reload` - Lädt die Bancho-Einstellungen neu (die, die sich über RAP bearbeiten lassen)  
+- `!system maintenance on/off` - Schaltet den Wartungsmodus von Bancho ein/aus  
+- `!moderated on/off` - Schaltet den moderierten Modus für den aktuellen Channel ein/aus  
+- `!silence <username> <count> <unit (s/m/h/d)> <reason>` - Schaltet einen Benutzer stumm  
+- `!unsilence <target>` - Hebt die Stummschaltung des angegebenen Benutzers auf   
+- `!kick <username>` - Kickt einen Benutzer vom Server  
+- `!ban <username>` - Bannt und kickt jemanden  
+- `!unban <username>` - Hebt den Bann von jemandem auf  
+- `!restrict <username>` - Setzt jemanden auf „restricted“  
+- `!unrestrict <username>` - Hebt die Restriction von jemandem auf  
+- `!alert <message>` - Schickt eine Benachrichtigung an alle Benutzer, die mit Bancho verbunden sind  
+- `!alertu  <username> <message>` - Schickt eine Benachrichtigung an einen bestimmten Benutzer

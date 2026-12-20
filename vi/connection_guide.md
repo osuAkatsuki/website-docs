@@ -1,57 +1,57 @@
 ---
-title: "Kết nối tới Akatsuki"
-old_id: 1
+title: "Cách kết nối"
+reference_version: 97d1b88975a17b794a7e547469227598
 ---
 
-## Kết nối tới Akatsuki: Patcher
+## Cách kết nối tới Akatsuki: Patcher
 
-- Tải Akatsuki Patcher, bạn có thể tìm thấy đường dẫn [tại đây](https://akatsuki.gg/patcher).
+- Tải Akatsuki Patcher [tại đây](https://akatsuki.gg/patcher).
 - Chạy Akatsuki Patcher.
-- Chúc bạn chơi game vui vẻ!
+- Chúc bạn chơi osu! vui vẻ trên Akatsuki!
 
-Patcher gửi cho bọn mình thông tin kỹ thuật, như được mô tả trong [chính sách quyền riêng tư](https://akatsuki.gg/doc/privacy) (bằng tiếng Anh).
+Patcher sẽ gửi cho chúng mình một số thông tin kỹ thuật, như được mô tả trong [chính sách quyền riêng tư](https://akatsuki.gg/doc/privacy).
 
-## Kết nối tới Akatsuki: Windows Shortcut
+## Cách kết nối tới Akatsuki: Shortcut trên Windows
 
-- Tìm file `osu!.exe` trên máy tính của bạn.
-- Chuột phải vào file `osu!.exe` và chọn **Create Shortcut**.
-- Chuột phải vào shortcut mới tạo và chọn **Properties**.
-- Trong **Properties**, thêm `-devserver akatsuki.gg` vào ô **Target**.
-- Bấm vào nút **Apply** để lưu các thay đổi.
-- Tắt cửa sổ **Properties**.
-- Chạy game từ shortcut mới tạo.
-- Chúc bạn chơi game vui vẻ!
+- Tìm ứng dụng `osu!.exe` trên máy tính của bạn.
+- Nhấp chuột phải vào tệp `osu!.exe` rồi chọn **Tạo lối tắt (Create Shortcut)**.
+- Nhấp chuột phải vào shortcut vừa tạo rồi chọn **Thuộc tính (Properties)**.
+- Trong cửa sổ **Thuộc tính (Properties)**, thêm `-devserver akatsuki.gg` vào cuối ô **Đích (Target)**.
+- Nhấp vào nút **Áp dụng (Apply)** để lưu thay đổi.
+- Đóng cửa sổ **Thuộc tính (Properties)**.
+- Chạy game từ shortcut đó.
+- Chúc bạn chơi osu! vui vẻ trên Akatsuki!
 
-Nếu chưa hiểu, bạn có thể xem hướng dẫn bằng video [tại đây](https://youtu.be/vN8zqgmN_kI)!
+Bạn cũng có thể xem video hướng dẫn [tại đây](https://youtu.be/vN8zqgmN_kI)!
 
-## Kết nối tới Akatsuki: Linux 
+## Cách kết nối tới Akatsuki: Linux 
 
-- Mở launch script osu! của bạn.
-- Nếu `"$@"` chưa có ở sau `osu!.exe`, thêm nó vào. Ví dụ, thay `wine osu\!.exe` thành `wine osu\!.exe "$@"`.
-- Khi chạy script, thêm `-devserver akatsuki.gg`. Ví dụ, nếu bạn hay dùng `./osu.sh` để mở osu!, hãy dùng `./osu.sh -devserver akatsuki.gg`.
+- Mở script khởi chạy osu! của bạn.
+- Nếu sau `osu!.exe` chưa có `"$@"` thì hãy thêm vào. Ví dụ: sửa `wine osu\!.exe` thành `wine osu\!.exe "$@"`.
+- Khi chạy script, thêm `-devserver akatsuki.gg`. Chẳng hạn, nếu bạn thường dùng `./osu.sh` để mở osu!, hãy chạy `./osu.sh -devserver akatsuki.gg`.
 
-Nếu bạn chỉ chơi trên Akatsuki, bạn có thể thay `"$@"` bằng `-devserver akatsuki.gg`. Bằng cách này, bạn sẽ không cần phải gõ thêm server address mỗi lần bạn muốn chơi nữa!
+Nếu chỉ chơi trên Akatsuki, bạn có thể thay `"$@"` bằng `-devserver akatsuki.gg`. Như vậy, bạn sẽ không phải gõ địa chỉ máy chủ mỗi lần muốn chơi nữa!
 
-## Kết nối tới Akatsuki: MacOS
+## Cách kết nối tới Akatsuki: macOS
 
-### Nếu bạn đang chạy `osu!.exe` trực tiếp: 
-- Tìm **EXE Flags** trong file properties.
-- Thêm `-devserver akatsuki.gg` vào ô argument.
-- Lưu các thay đổi rồi chạy nó bình thường.
-- Chúc bạn chơi game vui vẻ!
+### Nếu bạn chạy trực tiếp `osu!.exe`: 
+- Tìm mục **EXE Flags** trong phần thuộc tính của tệp.
+- Thêm `-devserver akatsuki.gg` vào ô tham số.
+- Lưu thay đổi rồi chạy game như bình thường.
+- Chúc bạn chơi osu! vui vẻ trên Akatsuki!
 
-### Nếu bạn đang chạy `osu!.exe` dùng một file bat (`execute.bat`):
-- Mở **file bat** trong một trình chỉnh sửa file.
-- Thêm `-devserver akatsuki.gg` vào cùng một dòng với start `C:\osu!\osu!.exe`.
-- Lưu file và chạy nó như bình thường.
-- Chúc bạn chơi game vui vẻ!
+### Nếu bạn chạy `osu!.exe` qua tệp bat (`execute.bat`):
+- Mở **tệp bat** bằng một trình soạn thảo.
+- Thêm `-devserver akatsuki.gg` vào cùng dòng với lệnh start `C:\osu!\osu!.exe`.
+- Lưu thay đổi rồi chạy tệp như bình thường.
+- Chúc bạn chơi osu! vui vẻ trên Akatsuki!
 
-## Quay trở lại Bancho (server chính thức):
+## Cách quay lại Bancho:
 
-- Xoá `-devserver akatsuki.gg` khỏi shortcut bạn dùng để mở osu!.
+- Xóa lệnh `-devserver akatsuki.gg` khỏi shortcut mà bạn dùng để mở osu!.
 
-Bạn nên giữ cả 2 shortcut: một cho [server chính thức](https://osu.ppy.sh) và một cái nữa cho Akatsuki. Vì lý do bảo mật, mỗi lần đổi server bạn sẽ phải nhập lại tài khoản và mật khẩu của mình.
+Bạn nên có ít nhất 2 shortcut: một cho [máy chủ chính thức](https://osu.ppy.sh) và một cho Akatsuki. Vì lý do bảo mật, mỗi lần chuyển máy chủ, bạn sẽ phải nhập lại thông tin đăng nhập.
 
-## Nếu bạn vẫn cần giúp đỡ:
+## Khắc phục sự cố:
 
-- Nếu bạn có bất kỳ trở ngại nào, hãy liên hệ chúng mình tại [Discord](https://akatsuki.gg/discord) nhé!
+- Nếu gặp vấn đề gì, bạn cứ thoải mái liên hệ với chúng mình qua [Discord](https://akatsuki.gg/discord) nhé!

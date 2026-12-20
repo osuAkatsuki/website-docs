@@ -1,15 +1,16 @@
 ---
 title: "Các lệnh của Aika"
-old_id: 4
+reference_version: d1336ea03d0d21a2a691c3e191a7bd7d
 ---
-Đây là những lệnh bạn có thể sử dụng với Aika, bot chat của Akatsuki.  
 
-### General commands
-- `!roll` - Trả kết quả một số ngẫu nhiên từ 0 đến 100  
-- `!roll <số>` - Trả kết quả một số ngẫu nhiên từ 0 đến số đã cho
-- `!help` - Hiển thị danh sách lệnh & cách dùng (như trang này)
+Đây là các lệnh mà Aika, bot chat của chúng mình, hỗ trợ.  
 
-### Faq commands
+### Lệnh chung
+- `!roll` - Trả về một số ngẫu nhiên từ 0 đến 100  
+- `!roll <num>` - Trả về một số ngẫu nhiên từ 0 đến num  
+- `!help` - Hiện tin nhắn trợ giúp  
+
+### Lệnh FAQ
 - `!faq rules`  
 - `!faq swearing`  
 - `!faq spam`  
@@ -21,25 +22,25 @@ old_id: 4
 - `!faq changelog`  
 - `!faq status`  
 
-### Tillerino-like commands
-Aika có một số lệnh cơ bản khá giống Tillerino. Chúng sẽ chỉ hoạt động nếu như bạn gửi PM cho Aika. Hiện tại bot chỉ tính được PP cho osu!standard và osu!mania và chưa thể gợi ý map cho bạn như Tillerino, nhưng hi vọng sắp tới sẽ có, chắc thế...
+### Lệnh kiểu Tillerino
+Aika có một số lệnh tương tự Tillerino. Các lệnh này chỉ hoạt động khi bạn gửi cho Aika qua tin nhắn riêng (PM). Lưu ý rằng hệ thống PP mới chỉ có cho osu!standard và osu!mania. Hiện tại bot chưa hỗ trợ gợi ý beatmap, hy vọng sau này sẽ có tính năng đó.
 
-- `/np` - Hiển thị PP cho map bạn đang nghe/chơi (chỉ hoạt động với map osu!standard)  
-- `!last` - Hiển thị thông tin (và PP nhận được, nếu đó là score osu! standard) của score cuối cùng bạn đã chơi (submit)   
-- `!with <mods>` - Hiển thị PP cho map bạn đã `/np` trước đó với mod đã cho. Các mod được hỗ trợ là `NF, EZ, HD, HR, DT, HT, NC, FL, SO, RX, AP.`. Đừng dùng dấu cách nếu bạn muốn xem PP của 2 mod trở lên (vd: `!with HDHR`)
+- `/np` - Hiện PP của bài đang chơi (chỉ khi đó là bài osu!standard)  
+- `!last` - Hiện thông tin (và lượng PP nhận được, nếu đó là điểm số osu!standard) về điểm số được gửi lên gần nhất  
+- `!with <mods>` - Hiện PP của beatmap đã yêu cầu trước đó với các mod bạn chọn. Các mod được hỗ trợ là `NF, EZ, HD, HR, DT, HT, NC, FL, SO, RX, AP.`. Đừng dùng dấu cách khi nhập nhiều mod (vd: `!with HDHR`)
 
-### Admin commands
-- `!system restart` - Khởi động lại server. Tất cả mọi người sẽ bị ngắt kết nối và sẽ tự kết nối lại sau ít phút  
-- `!system status` - Hiển thị tình trạng server  
-- `!system reload` - Làm mới cài đặt bancho (mấy cái chỉnh được trong RAP)  
-- `!system maintenance on/off` - Bật/tắt chế độ bảo trì
-- `!moderated on/off` - Turn on/off moderated mode for the current channel  
-- `!silence <username> <count> <unit (s/m/h/d)> <reason>` - Cho ai đó nín lại  
-- `!unsilence <target>` - Bỏ chế độ nín của ai đó   
-- `!kick <username>` - Đá một người khỏi server  
-- `!ban <username>` - Cấm chơi và đá ai đó khỏi server  
-- `!unban <username>` - Huỷ bỏ lệnh cấm chơi của ai đó  
-- `!restrict <username>` - Cho ai đó vào danh sách hạn chế  
-- `!unrestrict <username>` - Xoá ai đó khỏi danh sách hạn chế  
-- `!alert <message>` - Gửi một thông báo cho tất cả các người dùng đang online
-- `!alertu  <username> <message>` - Gửi thông báo tới một người nhất định trên server
+### Lệnh quản trị
+- `!system restart` - Khởi động lại máy chủ. Mọi người sẽ bị ngắt kết nối rồi tự động kết nối lại  
+- `!system status` - Hiện trạng thái máy chủ  
+- `!system reload` - Tải lại cài đặt của Bancho (những cài đặt có thể chỉnh sửa từ RAP)  
+- `!system maintenance on/off` - Bật/tắt chế độ bảo trì của Bancho  
+- `!moderated on/off` - Bật/tắt chế độ kiểm duyệt cho kênh hiện tại  
+- `!silence <username> <count> <unit (s/m/h/d)> <reason>` - Cấm chat một người dùng  
+- `!unsilence <target>` - Gỡ cấm chat cho người dùng được chỉ định   
+- `!kick <username>` - Kick một người dùng khỏi máy chủ  
+- `!ban <username>` - Ban và kick một người dùng  
+- `!unban <username>` - Gỡ ban cho một người dùng  
+- `!restrict <username>` - Hạn chế một người dùng  
+- `!unrestrict <username>` - Gỡ hạn chế cho một người dùng  
+- `!alert <message>` - Gửi thông báo đến mọi người dùng đang kết nối với Bancho  
+- `!alertu  <username> <message>` - Gửi thông báo đến một người dùng cụ thể
